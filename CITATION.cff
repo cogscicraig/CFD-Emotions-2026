@@ -1,0 +1,50 @@
+cff-version: "1.2.0"
+message: "If you use the data, facial landmark templates, or analysis code in this repository, please cite this resource and the accompanying manuscript."
+title: "Recognizing Emotions in the Chicago Face Database: Norming Data, Facial Landmark Templates, and Analysis Code"
+type: dataset
+authors:
+  - family-names: Gallagher
+    given-names: "R. Craig"
+    name-suffix: "Jr."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Ives
+    given-names: "Emily R."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Robins
+    given-names: "Ryder W."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Yuan
+    given-names: Qifang
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Sappenfield
+    given-names: "Adeline R."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Thames
+    given-names: "Amelia J."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Morris
+    given-names: "James P."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Dodson
+    given-names: "Chad S."
+    affiliation: "Department of Psychology, University of Virginia"
+  - family-names: Boker
+    given-names: "Steven M."
+    affiliation: "Department of Psychology, University of Virginia"
+repository-code: "https://github.com/cogscicraig/CFD-Emotions-2026"
+abstract: >-
+  Research resources accompanying the manuscript Recognizing Emotions in the
+  Chicago Face Database. The study obtained perceptual ratings from 300
+  participants for 256 photographs of 64 target identities displaying angry,
+  fearful, happy open-mouth, and happy closed-mouth expressions. The resources
+  include image-level norms for perceived valence, arousal, intensity, clarity,
+  and genuineness, categorical emotion labels, facial landmark templates based
+  on a 189-point standard, and R code for the reported analyses.
+keywords:
+  - Chicago Face Database
+  - facial expressions
+  - emotion perception
+  - stimulus validation
+  - norming data
+  - facial landmarks
+  - geometric morphometrics
